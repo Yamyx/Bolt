@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 461.32 298.43">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #14b3dd;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke: #21b5e2;
+        stroke-width: 2px;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: #32bce3;
+      }
+
+      .cls-3, .cls-5 {
+        fill: none;
+      }
+
+      .cls-5 {
+        stroke: #1cb6e5;
+        stroke-width: 5px;
+      }
+
+      .cls-6 {
+        fill: #1cb6e5;
+        opacity: 0;
+      }
+    </style>
+  </defs>
+  <g id="Calque_13" data-name="Calque 13">
+    <g>
+      <path class="cls-6" d="M78.3,2.5h374.23l6.25,209.26-78.95,59.35H2.5l.36-208.92S71.6,2.5,78.3,2.5Z"/>
+      <polygon class="cls-1" points="357.96 297.42 135.51 296.43 124.13 278.05 378.42 278.05 357.96 297.42"/>
+      <line class="cls-3" x1="124.13" y1="278.05" x2="2.49" y2="278.05"/>
+      <polygon class="cls-2" points="127.41 297.39 114.01 297.42 106.83 283.87 118.97 283.87 127.41 297.39"/>
+      <polygon class="cls-2" points="106.9 297.39 93.51 297.42 86.34 283.87 99.65 283.87 106.9 297.39"/>
+      <polygon class="cls-2" points="86.4 297.39 73 297.42 65.86 283.87 79.16 283.87 86.4 297.39"/>
+      <polygon class="cls-2" points="65.89 297.39 52.5 297.42 45.37 283.87 58.68 283.87 65.89 297.39"/>
+      <polygon class="cls-2" points="45.39 297.39 31.99 297.42 24.89 283.87 38.19 283.87 45.39 297.39"/>
+      <polygon class="cls-2" points="24.89 297.39 11.49 297.42 4.4 283.87 17.71 283.87 24.89 297.39"/>
+      <polygon class="cls-4" points="453.59 79.07 398.48 79.07 396.52 3.58 451.34 3.58 453.59 79.07"/>
+      <polygon class="cls-4" points="407.75 13.11 408.43 38.58 425.77 62.2 441.71 38.71 440.97 13.11 407.75 13.11"/>
+      <path class="cls-5" d="M78.3,2.5h374.23l6.25,209.26-78.95,59.35H2.5l.36-208.92S71.6,2.5,78.3,2.5Z"/>
+    </g>
+  </g>
+</svg>
