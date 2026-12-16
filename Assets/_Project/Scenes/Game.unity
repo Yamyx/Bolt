@@ -1129,6 +1129,7 @@ RectTransform:
   - {fileID: 1900710445}
   - {fileID: 1932774393}
   - {fileID: 647302036}
+  - {fileID: 1283612353}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1277,12 +1278,12 @@ RectTransform:
   m_Children:
   - {fileID: 218782248}
   - {fileID: 1380510885}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1130031375}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 540, y: 960}
-  m_SizeDelta: {x: 1080, y: 1920}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1283612354
 MonoBehaviour:
@@ -2164,4 +2165,3 @@ SceneRoots:
   - {fileID: 1976524025}
   - {fileID: 1130031375}
   - {fileID: 1178389972}
-  - {fileID: 1283612353}
