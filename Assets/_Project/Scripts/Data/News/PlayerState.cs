@@ -35,7 +35,7 @@ public class PlayerState // tout ce qui concerne un joueur
 
     public void Refresh() // met à jour les textes
     {
-        hpText.text = $"PV : {hp}"; // PV à l'écran
-        apText.text = $"PA : {ap}"; // PA à l'écran
+        if (hpText != null) hpText.text = $"PV : {hp}"; // seulement si un texte est assigné
+        if (apText != null) apText.text = $"PA : {ap}"; // idem
     }
 }

@@ -10,6 +10,7 @@ public class GameManager : MonoBehaviour // gère les règles et les tours
     [SerializeField] private CardView cardPrefab;  // modèle de carte à copier
     [SerializeField] private CardZoom zoom;        // affichage en grand
     [SerializeField] private TMP_Text damageText;  // dégâts prévus ou résultat
+    [SerializeField] private TMP_Text opponentDamageText;  //
 
     private readonly List<CardData> opponentHand = new(); // main de l'adversaire (invisible)
     private bool gameOver;                                // vrai quand la partie est finie
@@ -188,5 +189,6 @@ public class GameManager : MonoBehaviour // gère les règles et les tours
         player.Refresh();   // tes PV et PA
         opponent.Refresh(); // les siens
         damageText.text = $"Dégâts prévus : {Attack(player, opponent, false)}"; // prévision
+        opponentDamageText.text = $"Dégâts prévus : {Attack(opponent, player, false)}";
     }
 }

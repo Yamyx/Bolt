@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0767a9b7e728df24093cff1ec6d2aa0e, type: 3}
+  m_Name: ArmeKaboom
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
+  cardName: Kaboom
+  artwork: {fileID: 0}
+  nbrTurn: 3
+  PA: 3
+  weakness: 
+  type: Contondant
+  damage: 5
+  description: 
+  type: 0
+  damage: 0
