@@ -1,7 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "NouvelleCarte", menuName = "Jeu/Carte")]
-public class CardData : ScriptableObject
+public abstract class CardData : ScriptableObject // ScriptableObject = fiche de données enregistrée dans Project
 {
     public string cardName;
     public Sprite artwork;
@@ -11,4 +10,6 @@ public class CardData : ScriptableObject
     public string type;
     public int damage;    
     [TextArea] public string description;
+    
+    public abstract string GetStats();
 }
