@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cc27e088659b0941b6bd7bd5076a969, type: 3}
   m_Name: ObjKit
   m_EditorClassIdentifier: Assembly-CSharp::ItemCard
-  cardName: 
+  cardName: Kit de programmation
   artwork: {fileID: 0}
-  apCost: 0
-  description: 
+  apCost: 1
+  description: Change l'emplacement de 2 cartes.
   type: 0

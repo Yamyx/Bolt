@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cc27e088659b0941b6bd7bd5076a969, type: 3}
   m_Name: ObjLaser
   m_EditorClassIdentifier: Assembly-CSharp::ItemCard
-  cardName: 
+  cardName: "Laser de pr\xE9cision"
   artwork: {fileID: 0}
-  apCost: 0
-  description: 
-  type: 0
+  apCost: 1
+  description: "D\xE9truit n'importe quelle carte en jeu."
+  type: 1

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0749b8f2f9dc1764590f6d62754dfd66, type: 3}
   m_Name: BouclierFaibleTranchant
   m_EditorClassIdentifier: Assembly-CSharp::ShieldCard
-  cardName: 
+  cardName: Bouclier
   artwork: {fileID: 0}
-  apCost: 0
+  apCost: 1
   description: 
-  weakness: 0
+  weakness: 1
