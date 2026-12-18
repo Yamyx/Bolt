@@ -13,6 +13,7 @@ public class PauseMenu : MonoBehaviour
 
     public void Pause() // bouton Pause
     {
+        Debug.Log("menu pause");
         pausePanel.SetActive(true); // affiche le panneau
         Time.timeScale = 0f;        // fige le temps
     }
