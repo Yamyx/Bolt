@@ -2671,7 +2671,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   player: {fileID: 7060171633273941109}
   npc: {fileID: 446554272240979683}
-  startShield: {fileID: 0}
+  startShield: {fileID: 11400000, guid: 326e318d5d2ced44695d553d827b5581, type: 2}
   endPanel: {fileID: 8768476339087261689}
 --- !u!114 &9180676840445824807
 MonoBehaviour:
