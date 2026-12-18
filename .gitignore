@@ -73,3 +73,5 @@ Android key signature
 Assets/Settings/Mobile_RPAsset.asset
 
 ProjectSettings/GraphicsSettings.asset
+
+.utmp/
