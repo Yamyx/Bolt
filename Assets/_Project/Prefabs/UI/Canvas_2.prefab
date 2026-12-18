@@ -3335,6 +3335,7 @@ GameObject:
   - component: {fileID: 3203949404415929852}
   - component: {fileID: 1166585902829551527}
   - component: {fileID: 4284403490585472537}
+  - component: {fileID: 6930771691912942440}
   m_Layer: 5
   m_Name: Canvas_2
   m_TagString: Untagged
@@ -3464,6 +3465,19 @@ MonoBehaviour:
   nameText: {fileID: 765842274775612628}
   statsText: {fileID: 8206529202890420911}
   descriptionText: {fileID: 4005411565419511067}
+--- !u!114 &6930771691912942440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8848454402696305156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99e61b81cd2b38d47a25c100623fc76d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
+  pausePanel: {fileID: 4501197701429606220}
 --- !u!1 &9114026524275874687
 GameObject:
   m_ObjectHideFlags: 0
