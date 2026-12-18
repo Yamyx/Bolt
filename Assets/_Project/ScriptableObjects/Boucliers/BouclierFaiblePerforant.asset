@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: BouclierFaiblePerforant
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Bouclier
-  artwork: {fileID: 0}
+  artwork: {fileID: -259805528967969564, guid: f5c55caf8a5f1304d8b918195d1c48bc, type: 3}
   apCost: 1
   description: 
   weakness: 3
+  durability: 0

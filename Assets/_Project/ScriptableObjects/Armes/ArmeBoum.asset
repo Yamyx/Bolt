@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9ea298c045ec6a4389eb6cdfd6275b2, type: 3}
   m_Name: ArmeBoum
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
-  cardName: Boum
-  artwork: {fileID: 0}
+  cardName: Boom
+  artwork: {fileID: -7239401800329290295, guid: 4c3c28df21780af40bdc4be443d2bc7a, type: 3}
   apCost: 2
   description: 
   type: 2
   damage: 3
+  durability: 0

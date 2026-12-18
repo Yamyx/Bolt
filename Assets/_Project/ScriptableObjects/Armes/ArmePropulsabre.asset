@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: ArmePropulsabre
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Propulsabre
-  artwork: {fileID: 0}
+  artwork: {fileID: 8337936795707298741, guid: 22f121e5c4475344693b2bc946824c78, type: 3}
   apCost: 3
   description: 
   type: 1
   damage: 5
+  durability: 0

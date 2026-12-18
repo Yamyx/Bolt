@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: ArmeCute
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Cut-E
-  artwork: {fileID: 0}
+  artwork: {fileID: -5292758248709894714, guid: e8be7c8fe7beacc45943bf25ca27e1cf, type: 3}
   apCost: 1
   description: 
   type: 1
   damage: 1
+  durability: 0

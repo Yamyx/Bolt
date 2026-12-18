@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: ArmeBim
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Bim
-  artwork: {fileID: 0}
+  artwork: {fileID: -7681125048695070981, guid: 9dca0bc36b69ff54a806efea7470ffab, type: 3}
   apCost: 1
   description: 
   type: 2
   damage: 1
+  durability: 0

@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: ArmeBratata
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Bratata
-  artwork: {fileID: 0}
+  artwork: {fileID: -3721732810698945273, guid: fe98742b7a4be1a4e965c2e514792a2f, type: 3}
   apCost: 1
   description: 
   type: 3
   damage: 1
+  durability: 0

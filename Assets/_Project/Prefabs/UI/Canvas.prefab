@@ -3976,6 +3976,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5559867814732907098, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
+      propertyPath: m_Spacing
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5559867814732907098, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
+      propertyPath: m_ChildAlignment
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5559867814732907098, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
+      propertyPath: m_Padding.m_Left
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5559867814732907098, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
+      propertyPath: m_Padding.m_Right
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 6307044423871963388, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
       propertyPath: m_Name
       value: OpponentWeapons
@@ -3983,8 +3999,30 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6307044423871963388, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7999976143562675117}
   m_SourcePrefab: {fileID: 100100000, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
+--- !u!1 &2599126047648641486 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6307044423871963388, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
+  m_PrefabInstance: {fileID: 8329104193250971954}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7999976143562675117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2599126047648641486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
+  m_HorizontalFit: 2
+  m_VerticalFit: 0
 --- !u!224 &5069950831271229654 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3876184521391925732, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
@@ -3995,7 +4033,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1764267758134051234, guid: dbe3340a8d5623c4cb6e808b02c1e949, type: 3}
   m_PrefabInstance: {fileID: 8329104193250971954}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 2599126047648641486}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1f4597721e90e7c47bfd2078fcd00e89, type: 3}

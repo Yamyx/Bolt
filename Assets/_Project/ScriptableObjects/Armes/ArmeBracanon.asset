@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ArmeBracanon
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Bracanon
-  artwork: {fileID: 0}
+  artwork: {fileID: -1114993402546252580, guid: 9a5ead2ddcc6e8748973b7919531def6, type: 3}
   apCost: 2
   description: 
   type: 3

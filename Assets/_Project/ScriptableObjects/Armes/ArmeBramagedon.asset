@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ArmeBramagedon
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Bramagedon
-  artwork: {fileID: 0}
+  artwork: {fileID: 7319657891923158300, guid: 22c2a42bb70c6da44a1d460c0575b1ca, type: 3}
   apCost: 3
   description: 
   type: 3

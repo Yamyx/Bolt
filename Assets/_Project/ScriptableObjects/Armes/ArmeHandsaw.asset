@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: ArmeHandsaw
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
   cardName: Handsaw
-  artwork: {fileID: 0}
+  artwork: {fileID: -3369359691233890220, guid: bb00a32b354450247a7bdd808394edb7, type: 3}
   apCost: 2
   description: 
   type: 1
   damage: 3
+  durability: 0

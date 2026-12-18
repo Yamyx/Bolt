@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: BouclierUnivers
   m_EditorClassIdentifier: Assembly-CSharp::ShieldCard
   cardName: Bouclier
-  artwork: {fileID: 0}
+  artwork: {fileID: -2654891588666296570, guid: 0d5aba0bf8e13e846b77c0bb18b7d504, type: 3}
   apCost: 0
   description: 
   weakness: 0
