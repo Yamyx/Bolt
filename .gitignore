@@ -70,3 +70,6 @@ crashlytics-build.properties
 
 Android key signature
 *.keystore
+Assets/Settings/Mobile_RPAsset.asset
+
+ProjectSettings/GraphicsSettings.asset
