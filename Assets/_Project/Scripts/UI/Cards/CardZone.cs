@@ -73,6 +73,8 @@ public abstract class CardZone : MonoBehaviour, IDropHandler
 
     public void OnDrop(PointerEventData e) // une carte est lâchée sur la zone
     {
+        Debug.Log($"OnDrop sur {name}, pointerDrag={(e.pointerDrag ? e.pointerDrag.name : "null")}, owner={Owner}");
+        
         CardView dropped = e.pointerDrag != null ? e.pointerDrag.GetComponent<CardView>() : null;
         if (dropped != null && Owner != null) Owner.OnDroppedOnZone(dropped, this);
     }

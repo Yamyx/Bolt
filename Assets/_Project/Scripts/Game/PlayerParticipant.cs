@@ -66,6 +66,8 @@ public class PlayerParticipant : Participant
 
     public override void OnDroppedOnZone(CardView card, CardZone zone) // arme ou bouclier lâché sur une zone
     {
+        Debug.Log($"Drop: myTurn={myTurn}, zoneOwner={zone.Owner}, hand={card.Hand}, accepts={zone.Accepts(card.Data)}, canAdd={zone.CanAdd}, ap={Ap}/{card.Data.apCost}");
+        
         if (!myTurn || zone.Owner != this || card.Hand == null) return; // ma zone, ma main, mon tour
         CardData data = card.Data;
         if (!zone.Accepts(data) || !zone.CanAdd || data.apCost > Ap) return; // type, place, PA

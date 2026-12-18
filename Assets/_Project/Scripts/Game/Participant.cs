@@ -24,7 +24,10 @@ public abstract class Participant : MonoBehaviour
 
     protected virtual void Awake()
     {
-        weapons.Owner = this; // les zones savent à qui elles sont
+        if (deck == null) Debug.LogError($"{name} : Deck non assigné", this);
+        if (weapons == null) Debug.LogError($"{name} : Weapons non assignées", this);
+        if (shields == null) Debug.LogError($"{name} : Shields non assignés", this);
+        weapons.Owner = this;
         shields.Owner = this;
     }
 
