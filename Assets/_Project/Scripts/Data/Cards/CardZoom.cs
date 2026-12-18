@@ -5,7 +5,7 @@ using UnityEngine.UI; // composants d'interface
 // À placer sur un objet TOUJOURS actif (ex. le Canvas), pas sur le panneau
 public class CardZoom : MonoBehaviour
 {
-    [SerializeField] private GameObject panel;          // le panneau du zoom
+    [SerializeField] private CanvasGroup panel;          // le panneau du zoom
     [SerializeField] private Image artwork;             // la grande illustration
     [SerializeField] private TMP_Text nameText;         // texte du nom
     [SerializeField] private TMP_Text statsText;        // texte des stats
@@ -19,8 +19,17 @@ public class CardZoom : MonoBehaviour
         nameText.text = card.cardName;           // nom
         statsText.text = card.GetStats();        // stats selon le type de carte
         descriptionText.text = card.description; // description
-        panel.SetActive(true);                   // affiche
+        
+        panel.alpha = 1;
+        panel.gameObject.SetActive(true);                   // affiche
     }
 
-    public void Hide() => panel.SetActive(false); // cache
+    public void Hide()
+    {
+        panel.alpha = 0;
+        panel.gameObject.SetActive(false); 
+        // cache
+    }
+    
+    
 }

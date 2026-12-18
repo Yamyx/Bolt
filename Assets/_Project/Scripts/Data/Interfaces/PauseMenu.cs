@@ -1,26 +1,27 @@
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
-    [SerializeField] private GameObject pausePanel;
+    [SerializeField] private CanvasGroup pausePanel;
 
     private void Start()
     {
-        pausePanel.SetActive(false);
+        Hide();
         Time.timeScale = 1f;
     }
 
+
     public void Pause()
     {
-        Debug.Log("ca marche pourtant");
-        pausePanel.SetActive(true);
+        Show();
         Time.timeScale = 0f;
     }
 
     public void Resume()
     {
-        pausePanel.SetActive(false);
+        Hide();
         Time.timeScale = 1f;
     }
 
@@ -28,5 +29,17 @@ public class PauseMenu : MonoBehaviour
     {
         Time.timeScale = 1f; // sinon le temps reste figé
         SceneManager.LoadScene("MainMenu");
+    }
+
+    private void Show()
+    {
+        pausePanel.alpha = 1f;
+        pausePanel.gameObject.SetActive(true);
+        
+    }
+    private void Hide()
+    {
+        pausePanel.alpha = 0;
+        pausePanel.gameObject.SetActive(false);
     }
 }
