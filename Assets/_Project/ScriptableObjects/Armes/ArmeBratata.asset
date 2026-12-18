@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9ea298c045ec6a4389eb6cdfd6275b2, type: 3}
   m_Name: ArmeBratata
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
-  cardName: 
-  artwork: {fileID: 0}
-  apCost: 0
+  cardName: Bratata
+  artwork: {fileID: -3721732810698945273, guid: fe98742b7a4be1a4e965c2e514792a2f, type: 3}
+  apCost: 1
   description: 
-  type: 0
-  damage: 0
+  type: 3
+  damage: 1
+  durability: 0

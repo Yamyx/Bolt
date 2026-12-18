@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cc27e088659b0941b6bd7bd5076a969, type: 3}
   m_Name: ObjKit
   m_EditorClassIdentifier: Assembly-CSharp::ItemCard
-  cardName: 
-  artwork: {fileID: 0}
-  apCost: 0
-  description: 
+  cardName: Kit de programmation
+  artwork: {fileID: 4616456687987743813, guid: 3bf0918492460584b8a2737c4b503f69, type: 3}
+  apCost: 1
+  description: "echange 2 cartes d'un m\xEAme module."
   type: 0

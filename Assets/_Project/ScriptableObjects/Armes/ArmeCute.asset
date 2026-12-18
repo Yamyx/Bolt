@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9ea298c045ec6a4389eb6cdfd6275b2, type: 3}
   m_Name: ArmeCute
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
-  cardName: 
-  artwork: {fileID: 0}
-  apCost: 0
+  cardName: Cut-E
+  artwork: {fileID: -5292758248709894714, guid: e8be7c8fe7beacc45943bf25ca27e1cf, type: 3}
+  apCost: 1
   description: 
-  type: 0
-  damage: 0
+  type: 1
+  damage: 1
+  durability: 0

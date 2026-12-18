@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9ea298c045ec6a4389eb6cdfd6275b2, type: 3}
   m_Name: ArmeBracanon
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCard
-  cardName: 
-  artwork: {fileID: 0}
-  apCost: 0
+  cardName: Bracanon
+  artwork: {fileID: -1114993402546252580, guid: 9a5ead2ddcc6e8748973b7919531def6, type: 3}
+  apCost: 2
   description: 
-  type: 0
-  damage: 0
+  type: 3
+  damage: 3
+  durability: 3
