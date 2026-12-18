@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7385176931076923321}
   - component: {fileID: 4529888704512301616}
   - component: {fileID: 5559867814732907098}
+  - component: {fileID: 1764267758134051234}
   m_Layer: 5
   m_Name: WeaponsListUI
   m_TagString: Untagged
@@ -102,3 +103,16 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &1764267758134051234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6307044423871963388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f4597721e90e7c47bfd2078fcd00e89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponZone
+  cardPrefab: {fileID: -1330332544398895075, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}

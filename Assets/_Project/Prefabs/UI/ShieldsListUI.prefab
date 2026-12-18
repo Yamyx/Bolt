@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 508811552735586458}
   - component: {fileID: 9192824295904849092}
   - component: {fileID: 2993176063276169537}
+  - component: {fileID: 4964074647924993107}
   m_Layer: 5
   m_Name: ShieldsListUI
   m_TagString: Untagged
@@ -119,6 +120,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
   m_HorizontalFit: 2
   m_VerticalFit: 0
+--- !u!114 &4964074647924993107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6061017434352201368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e3c0f6992fb25c4e9f66021eba0e3b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShieldZone
+  cardPrefab: {fileID: -1330332544398895075, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
 --- !u!1001 &4624336008781044443
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -129,7 +143,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 551521020294932942, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
       propertyPath: m_Name
-      value: ShieldUI (1)
+      value: CardUI
       objectReference: {fileID: 0}
     - target: {fileID: 1220245732075951434, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
       propertyPath: m_Pivot.x
@@ -209,18 +223,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1220245732075951434, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9212386854278646588, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9212386854278646588, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
-      propertyPath: m_Color.g
-      value: 0.23198485
-      objectReference: {fileID: 0}
-    - target: {fileID: 9212386854278646588, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
-      propertyPath: m_Color.r
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -243,7 +245,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 551521020294932942, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
       propertyPath: m_Name
-      value: ShieldUI
+      value: CardUI
       objectReference: {fileID: 0}
     - target: {fileID: 1220245732075951434, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
       propertyPath: m_Pivot.x
@@ -323,18 +325,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1220245732075951434, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9212386854278646588, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9212386854278646588, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
-      propertyPath: m_Color.g
-      value: 0.23198485
-      objectReference: {fileID: 0}
-    - target: {fileID: 9212386854278646588, guid: 9b64bd4fc6de256448ed401e90b3192c, type: 3}
-      propertyPath: m_Color.r
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
